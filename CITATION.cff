@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+type: software
+title: Explicit Mertens bounds for sums of prime reciprocals in Lean 4
+message: >-
+  Please cite this proof archive using the metadata below.
+  引用这份形式化证明时，请使用以下信息。
+authors:
+  - name: LiYian2
+    website: https://github.com/LiYian2
+date-released: '2026-12-02'
+repository-code: https://github.com/LiYian2/explicit-mertens-lean
+abstract: >-
+  Lean 4 formalization of an explicit error bound in Mertens' second theorem
+  for sums of prime reciprocals below x, for x > exp(100). The proof derives
+  a Chebyshev theta error bound with coefficient 0.001 for x >= exp(100)
+  using a zeta-zero theorem in the pinned upstream library. The archive
+  includes the source, frozen statement, proof export and local kernel
+  verification record.
+keywords:
+  - analytic number theory
+  - Mertens' second theorem
+  - sums of prime reciprocals
+  - Meissel–Mertens constant
+  - Chebyshev theta function
+  - explicit bounds
+  - Lean 4
+  - mathlib
+  - formalized mathematics
+  - 解析数论
+  - 梅滕斯第二定理
+  - 素数倒数和
+  - 切比雪夫函数
+  - 形式化证明
+references:
+  - type: article
+    authors:
+      - given-names: Christian
+        family-names: Axler
+    title: Effective Estimates for Some Functions Defined over Primes
+    journal: Integers
+    year: 2024
+    volume: 24
+    notes: Article A34
+    doi: 10.5281/zenodo.10943995
+    url: https://math.colgate.edu/~integers/y34/y34.pdf
+  - type: article
+    authors:
+      - given-names: Lowell
+        family-names: Schoenfeld
+    title: Sharper bounds for the Chebyshev functions θ(x) and ψ(x). II
+    journal: Mathematics of Computation
+    year: 1976
+    volume: 30
+    issue: 134
+    start: 337
+    end: 360
+    doi: 10.1090/S0025-5718-1976-0457374-X
+  - type: software
+    authors:
+      - name: crescent12138
+    title: First accepted Lean proof of Goldbach project task L-goldbach-cut-db37fed14c3ae7a60e30791f
+    repository-code: https://github.com/CGandGameEngineLearner/goldbach-proofs
+    commit: 100577b962bf2b2194a8d3b2dc8afe800b23f14d
+    url: https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/100577b962bf2b2194a8d3b2dc8afe800b23f14d/lean/Conjectures/Cuts/Taskdb37fed14c3ae7a60e30791f.lean
